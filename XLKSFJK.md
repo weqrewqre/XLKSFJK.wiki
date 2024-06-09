@@ -1,0 +1,4 @@
+After starting, you will see 1, 2, or 3 cute lemon patterns of different shapes that are briefly displayed on the screen, and you need to quickly remember their appearance within a specified time. As time goes on, the transparency of the pattern will gradually decrease, which not only increases the difficulty of memory, but also adds fun to the application.
+Transparency Challenge, Memory Matching! After the transparency is completely reduced, it will enter the critical matching stage. You need to quickly find the image that matches the previously memorized pattern from multiple lemon patterns on the screen within the specified time. Every successful match will bring you points and fill you with a sense of achievement.
+
+# **Email:[jonkdfwegjdh@icloud.com](mailto:jonkdfwegjdh@icloud.com)**
